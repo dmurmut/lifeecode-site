@@ -6,7 +6,8 @@
  * status "draft": page renders (for preview) but is noindex and left out of the
  * sitemap. Set status to "published" and datePublished to the actual date to publish.
  */
-export type EssayBlock = { type: "p" | "h2"; text: string };
+/** strong: exact substrings of text that the manuscript sets in bold. */
+export type EssayBlock = { type: "p" | "h2"; text: string; strong?: string[] };
 
 export type Essay = {
   slug: string;

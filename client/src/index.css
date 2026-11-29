@@ -168,6 +168,7 @@
     overflow-wrap: break-word;
   }
   .essay-body p + p { margin-top: 1.35rem; }
+  .essay-body strong { font-weight: 600; }
   .essay-body h2 {
     font-family: var(--font-serif);
     font-weight: 500;

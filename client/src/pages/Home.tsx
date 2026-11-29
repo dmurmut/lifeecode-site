@@ -7,7 +7,7 @@ import { essayPath, essays, formatDate, readingMinutes } from "@/content/essays"
 
 const themes = [
   ["01", "Technology", "What should we delegate, and what should remain ours?"],
-  ["02", "Behaviour", "Why does knowing so often fail to become doing?"],
+  ["02", "Behavior", "Why does knowing so often fail to become doing?"],
   ["03", "Influence", "How do other people’s expectations become our own?"],
 ];
 
@@ -40,7 +40,7 @@ export default function Home() {
             <p className="section-kicker">Nonfiction author</p>
             <h1 id="home-title" className="page-title home-title mt-5 max-w-[42rem]">The forces that shape us. The lives we build.</h1>
             <p className="mt-7 max-w-[35rem] text-[1.3rem] leading-[1.6] text-[#3D4139]">
-              Books and essays exploring how technology, behaviour, other people, and our own assumptions shape how we think, choose, act, and become.
+              Books and essays exploring how technology, behavior, other people, and our own assumptions shape how we think, choose, act, and become.
             </p>
             <div className="mt-9 flex flex-wrap items-center gap-x-7 gap-y-3">
               <a className="primary-button" href="/books/">Explore the books</a>

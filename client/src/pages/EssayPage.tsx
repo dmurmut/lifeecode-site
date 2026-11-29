@@ -2,7 +2,25 @@ import NewsletterForm from "@/components/NewsletterForm";
 import SiteLayout from "@/components/SiteLayout";
 import { essayBySlug, formatDate, readingMinutes } from "@/content/essays";
 import { usePageMeta } from "@/hooks/usePageMeta";
+import type { EssayBlock } from "@/content/essays";
+import type { ReactNode } from "react";
 import NotFound from "./NotFound";
+
+/** Renders a paragraph, setting the manuscript's bold phrases in <strong>. */
+function withEmphasis(block: EssayBlock): ReactNode {
+  if (!block.strong?.length) return block.text;
+  const parts: ReactNode[] = [];
+  let rest = block.text;
+  block.strong.forEach((phrase, i) => {
+    const at = rest.indexOf(phrase);
+    if (at < 0) throw new Error(`Emphasis not found in essay text: ${phrase}`);
+    if (at > 0) parts.push(rest.slice(0, at));
+    parts.push(<strong key={i}>{phrase}</strong>);
+    rest = rest.slice(at + phrase.length);
+  });
+  if (rest) parts.push(rest);
+  return parts;
+}
 
 const BOOK_TITLE = "What Should Remain Mine?";
 const BOOK_PATH = "/books/what-should-remain-mine/";
@@ -49,7 +67,7 @@ function EssayArticle({ slug }: { slug: string }) {
               block.type === "h2" ? (
                 <h2 key={i}>{block.text}</h2>
               ) : (
-                <p key={i}>{block.text}</p>
+                <p key={i}>{withEmphasis(block)}</p>
               )
             )}
           </div>
