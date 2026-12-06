@@ -21,7 +21,7 @@
 | 21 | आपका health data, आपकी permission? — Consent Manager और India का नया data law (final title; coverage Nov 8–14, 2026; release Tue 17 Nov 2026 8:00 AM IST) | package ready, awaiting creator review — source re-verification pending (see `verification_log_hi21.md`) — `editorial/episodes/hi21_november_8_14_2026/` |
 | 22 | पहले AI से पूछते हैं, फिर doctor से? — health सवालों में AI कब काम का, कब नहीं (final title; coverage Nov 15–21, 2026; release Tue 24 Nov 2026 8:00 AM IST) | package ready, awaiting creator review — source re-verification pending (see `verification_log_hi22.md`) — `editorial/episodes/hi22_november_15_21_2026/` |
 | 23 | ABHA का OTP माँगा गया — दें या न दें? (final title; coverage Nov 22–28, 2026; release Tue 1 Dec 2026 8:00 AM IST) | package ready, awaiting creator review — sources re-verified in Run B except the dropped Boston Scientific hook (see `verification_log_hi23.md`) — `editorial/episodes/hi23_november_22_28_2026/` |
-| 24 | अस्पताल का software hack हुआ — आपका data कहाँ गया, और आपको कौन बताएगा? (working title; coverage Nov 29 – Dec 5, 2026; release Tue 8 Dec 2026 8:00 AM IST) | in production — research done (Run A) — `editorial/episodes/hi24_november_29_december_5_2026/` |
+| 24 | आपकी hospital file किसके पास है — और leak हुई तो आपको कौन बताएगा? (final title; coverage Nov 29 – Dec 5, 2026; release Tue 8 Dec 2026 8:00 AM IST) | package ready, awaiting creator review — sources re-verified in Run B except MediaNama and the Khaitan PDF, which could not be re-opened (claims corroborated or dropped; see `verification_log_hi24.md`) — `editorial/episodes/hi24_november_29_december_5_2026/` |
 
 Next episodes: English 27, Hindi 25 (week of 6–12 December 2026).
 
