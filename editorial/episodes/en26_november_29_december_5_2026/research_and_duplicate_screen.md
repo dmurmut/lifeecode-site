@@ -186,3 +186,11 @@
 **Could not be opened / checked this run:** The Lancet article page; FDA CDRH "What's New" and press-announcements pages (permission timeouts — FDA guidance or press items in the window may have been missed); CMS newsroom; cisa.gov ICSMA pages; HHS OCR breach portal; Oregon/California AG portals; JMIR Diabetes article page; nature.com (MIT breathing paper); Monash IVF ASX notice; HaveIBeenPwned (permission timeout). None is relied on for a claim beyond what is marked.
 
 Research method note: four parallel research passes (US regulation; peer-reviewed studies; privacy/security; international/India) opened source pages; this run then re-opened S1, S4, S6, S7, S9, S11 and S12 directly and read S2, S3 and S16. Pages were read through a summarising fetch tool — Run C should re-check exact quotation wording before publishing.
+
+---
+
+## Run C verification note (Monday 7 December 2026)
+
+- Re-opened this run: LifeStance notice [S1] (still "Last updated December 3, 2026, at 9:24 p.m."; no count, no helpline); LifeStance PR Newswire statement of 3 Dec (via Finviz; "does not impact the Company's business operations or ability to serve patients"); Karolinska/EurekAlert release [S4] (all Story 2 figures confirmed); Diagnostic Imaging [S5] (26.1 vs 4.8 per 1,000 confirmed; MRI-completion and CI figures **not** on the page, so not used); Rutgers/EurekAlert release on the JAMA study (34% lifetime, 27% past month, friends/family vs professional help confirmed).
+- Could not re-open this run (fetch permission unavailable in the unattended session): FDA Early Alert [S6], JAMA full text [S9], ECRI release [S7], Commission pages [S11][S12], The Lancet. Claims from these rest on Run A's direct reading. The JAMA odds ratios (2.29, 1.88) come from Run A's full-text reading; ChatGPT share and reasons were dropped as not re-checked.
+- Privacy Radar mapped to the site scale: LifeStance High; ScreenTrustMRI Medium; Tablo Low; FDA–ECRI Medium; chatbots High.

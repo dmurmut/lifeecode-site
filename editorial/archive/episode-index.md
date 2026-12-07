@@ -10,7 +10,7 @@
 | 23 | Nov 8–14, 2026 | "Private and Secure" — Then Sent to Meta? The FTC and Seven States vs. Hims & Hers | awaiting review — pull request open; brief at `brief-data/23.json`; package in `editorial/episodes/en23_november_8_14_2026/` |
 | 24 | Nov 15–21, 2026 | Your Records, Your App — and Outside HIPAA: What the New Privacy Rule Changes for You | awaiting review — pull request open; brief at `brief-data/24.json`; package in `editorial/episodes/en24_november_15_21_2026/` |
 | 25 | Nov 22–28, 2026 | The Breach That Knows Your Device: What Boston Scientific's Phone-Scam Breach Means for Implant Patients | awaiting review — pull request open; brief at `brief-data/25.json`; package in `editorial/episodes/en25_november_22_28_2026/` |
-| 26 | Nov 29 – Dec 5, 2026 | The Vendor Knew You Were in Therapy: What the LifeStance Leak Shows About Mental-Health Data (working title) | in production — research done (Run A); `editorial/episodes/en26_november_29_december_5_2026/` |
+| 26 | Nov 29 – Dec 5, 2026 | The Vendor Knew You Were in Therapy: What the LifeStance Leak Shows About Mental-Health Data | awaiting review — pull request open; brief at `brief-data/26.json`; package in `editorial/episodes/en26_november_29_december_5_2026/` |
 
 ## Hindi
 | Episode | Title | Source |
