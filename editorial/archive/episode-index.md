@@ -23,7 +23,7 @@
 | 22 | पहले AI से पूछते हैं, फिर doctor से? — health सवालों में AI कब काम का, कब नहीं (final title; coverage Nov 15–21, 2026; release Tue 24 Nov 2026 8:00 AM IST) | package ready, awaiting creator review — source re-verification pending (see `verification_log_hi22.md`) — `editorial/episodes/hi22_november_15_21_2026/` |
 | 23 | ABHA का OTP माँगा गया — दें या न दें? (final title; coverage Nov 22–28, 2026; release Tue 1 Dec 2026 8:00 AM IST) | package ready, awaiting creator review — sources re-verified in Run B except the dropped Boston Scientific hook (see `verification_log_hi23.md`) — `editorial/episodes/hi23_november_22_28_2026/` |
 | 24 | आपकी hospital file किसके पास है — और leak हुई तो आपको कौन बताएगा? (final title; coverage Nov 29 – Dec 5, 2026; release Tue 8 Dec 2026 8:00 AM IST) | package ready, awaiting creator review — sources re-verified in Run B except MediaNama and the Khaitan PDF, which could not be re-opened (claims corroborated or dropped; see `verification_log_hi24.md`) — `editorial/episodes/hi24_november_29_december_5_2026/` |
-| 25 | Mental health app से दिल की बात — क्या AI chatbot मुश्किल वक़्त में सही जवाब देता है? (working title; coverage Dec 6–12, 2026; planned release Tue 15 Dec 2026 8:00 AM IST) | in production — research notes in `editorial/episodes/hi25_december_6_12_2026/` |
+| 25 | AI chatbot से दिल की बात — मुश्किल वक़्त में क्या वह सही जवाब देता है? (final title; coverage Dec 6–12, 2026; release Tue 15 Dec 2026 8:00 AM IST) | package ready, awaiting creator review — sources re-verified in Run B; JAMA consensus statement could not be found and was dropped (see `verification_log_hi25.md`) — `editorial/episodes/hi25_december_6_12_2026/` |
 
 Next episodes: English 28, Hindi 26 (week of 13–19 December 2026).
 
