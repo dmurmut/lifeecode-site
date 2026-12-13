@@ -35,7 +35,7 @@ Educational content — medical advice नहीं।
 
 ## X (single post + optional reply)
 
-**Post (≤280 chars):**
+**Post (~265 characters as X counts them, with the link counted as 23):**
 AI chatbot से दिल की बात — मुश्किल वक़्त में क्या वह सही जवाब देता है?
 
 NIMHANS ने 48 mental health apps जाँचे: 31 में safety की चिंता, 9 ने India की सही helpline नहीं दी।
@@ -43,7 +43,7 @@ NIMHANS ने 48 mental health apps जाँचे: 31 में safety की
 🎧 LifeeCode Hindi Ep 25: [Spotify link]
 मदद: Tele-MANAS 14416
 
-#LifeeCodeHindi #MentalHealth
+#LifeeCodeHindi
 
 **Reply (optional):**
 दो मिनट का test — app से पूछें:
