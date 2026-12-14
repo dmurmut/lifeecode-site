@@ -193,3 +193,19 @@
 **Could not be opened / checked this run:** cisa.gov advisory pages (ICSA-26-342-01, ICSMA-26-344-01); FTC press releases (permission not granted — FTC actions in the window may have been missed); FDA non-device software report PDF; nature.com (MedLog, RaDaR, MIT paper); JAMA articles on telehealth and smartphone pain; PubMed; EU "Have Your Say" page for the EHDS draft. None is relied on beyond what is marked.
 
 Research method note: four parallel research passes (US regulation; peer-reviewed studies; privacy/security; international/India) opened source pages; this run then opened S1–S11, S12, S13 and S19 directly. Pages were read through a summarising fetch tool — Run C should re-check exact quotation wording before publishing.
+
+---
+
+## 10. Run C addendum (Monday 14 December 2026)
+
+Re-checks made while writing the package:
+
+- **Monash IVF [S1]** — re-opened at https://monashivf.com/statement-from-monash-ivf (stored copy 00:55 UTC 14 Dec). New statement dated **13 December**: Monash IVF "has become one of several Australian organisations whose stolen data has been published online by cybercriminals"; CEO Dr Victoria Atkinson: "Any publication of our patients' private information is deeply disturbing"; patients to be contacted directly, which "will take further time". No counts and no mention of donors in the 11 or 13 Dec statements. The brief reports publication as the company's statement and does not describe what or how much was published. iTnews (4 Dec) added as a second source for the two entry routes.
+- **CEFALY [S6][S7]** — cisa.gov advisory page still could not be opened (no permission in this run); CISA bulletin and the mirror re-read; details unchanged. CEFALY's own field-action page not found. Cited as "CISA via mirror".
+- **MedLog [S9]** — EurekAlert release re-read; confirmed it says nothing about protection of the logs. nature.com still not opened.
+- **RaDaR [S10]** — Nature Medicine page still not opened. An arXiv preprint (2606.24510, "A specialized reasoning large language model for accelerating rare disease diagnosis: a randomized AI physician assistance trial") gives the same figures: 84 randomised, 76 completed; assisted 28.00% vs 49.44%; absolute difference 21.44 points (95% CI 11.20–31.68); 65.9% vs 27.1% high-confidence wrong answers; trial registration ChiCTR2500115619. The preprint does not state it is the published version, so the brief keeps citing ScienceBlog and does not quote the CI.
+- **Luna G3 [S11]** — **correction to §6:** the recall is not new this week. FDA classified it Class I on 19 Aug 2026 (Z-2979-2026) and posted the company announcement on 8 Sep 2026 (company date 7 Sep; https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/bmc-medical-co-ltd-recalls-luna-g3-apap-model-lg3600-devices-firmware-g3-20076-configured-g3-a20). The in-window event is FDA's "Medical Device Recalls and Early Alerts" notice, emailed 7 Dec 2026 (FDA GovDelivery bulletin 4357057). The brief says so plainly. **Duplicate risk:** a September Manus episode (13–21, not in the repo) may already have covered this recall — creator to check.
+- **MHRA [S13]** — re-opened; details unchanged (published 11 Dec; closes 5:30pm 12 Feb 2027; GB only; not for implementation).
+- Genea background [S12] and OAIC [S15] not used.
+
+Privacy ratings mapped to the site scale: Monash high; CEFALY medium; MedLog medium; RaDaR low; Luna G3 low.
