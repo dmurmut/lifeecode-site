@@ -12,7 +12,7 @@
 | 25 | Nov 22–28, 2026 | The Breach That Knows Your Device: What Boston Scientific's Phone-Scam Breach Means for Implant Patients | awaiting review — pull request open; brief at `brief-data/25.json`; package in `editorial/episodes/en25_november_22_28_2026/` |
 | 26 | Nov 29 – Dec 5, 2026 | The Vendor Knew You Were in Therapy: What the LifeStance Leak Shows About Mental-Health Data | awaiting review — pull request open; brief at `brief-data/26.json`; package in `editorial/episodes/en26_november_29_december_5_2026/` |
 | 27 | Dec 6–12, 2026 | The Most Private Records There Are: What the Monash IVF Leak Shows About Fertility Data | awaiting review — pull request open; brief at `brief-data/27.json`; package in `editorial/episodes/en27_december_6_12_2026/` |
-| 28 | Dec 13–19, 2026 | Working title: "De-identified" Isn't a Promise: When Health AI Can Remember Your Records | in production — Run A research done (20 Dec 2026); package in `editorial/episodes/en28_december_13_19_2026/` |
+| 28 | Dec 13–19, 2026 | "De-identified" Isn't a Promise: When Health AI Can Remember Your Records | awaiting review — pull request open; brief at `brief-data/28.json`; package in `editorial/episodes/en28_december_13_19_2026/` |
 
 ## Hindi
 | Episode | Title | Source |
