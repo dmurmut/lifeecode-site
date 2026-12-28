@@ -283,3 +283,23 @@ Health Minister Ong Ye Kung said there was no evidence of exfiltration or ransom
 None is relied on beyond what is marked.
 
 **Research method note:** three parallel research passes (US regulation and security; peer-reviewed studies; international and India) opened source pages. This run then opened S1–S13 directly. Pages were read through a summarising fetch tool, so Run C should re-check exact quotation wording before publishing.
+
+---
+
+## 10. Run C addendum (Monday 28 December 2026)
+
+Re-checks made while writing the package (pages read through a summarising fetch tool; quotes used in the brief were confirmed as excerpts):
+
+- **Orlando Health** — still no notice on orlandohealth.com opened. Two new secondary sources dated 26 Dec were opened and added to the brief: **BleepingComputer** (systems taken offline the evening of 20 Dec; on Christmas Day containing the threat and requiring employee password resets; on Saturday 26 Dec it "believed the attack was contained" and was verifying systems; no data breach confirmed; how attackers got in undisclosed; describes Artex as an AI-powered penetration-testing framework) and **News 6 / ClickOrlando** (Artex quote confirmed; "has not said whether any patient information was accessed"; no ransom statement). The brief adds "believed contained" and keeps "no confirmed breach, no confirmed ransomware". BleepingComputer's report of an FBI warning about Artex was not verified against an FBI source and is not used.
+- **Shields [S1]** — mass.gov release re-opened: all figures, the "likely gained access … through a third-party service" sentence, MFA, the remedies list, Suffolk Superior Court and the absence of admission language confirmed. Settlement document not opened.
+- **Chatbot study [S5]** — HMS release re-opened: 30 scenarios, 360 conversations, three named models plus 10 more, 96/87/58/17%, Rajpurkar and Reddy quotes, "short exchanges" limit confirmed. This release says **83%** abandoned safe advice (Run A's 82.6% is from the Weill Cornell release); the brief says "about 83%". science.org still not opened; the brief links the DOI. The mental-health crisis scenario is excluded from every file.
+- **Shark masks [S8]** — fda.gov page not re-opened (permission timed out). FDA's GovDelivery bulletin of the same communication (sent 22 Dec 2026, 2:47 PM EST) confirms the devices, "reports of serious complications", and that FDA is working with the manufacturer on mitigation strategies; the remaining details (intended use, complication list, stop-use advice) rely on Run A's opening of the full FDA page. SharkNinja's quote confirmed via Medical Daily (23 Dec).
+- **SurgeryPal [S9]** — EurekAlert page not re-opened (permission). A secondary write-up (Archyde, 23 Dec) corroborates 3% vs 10% and that the app "does not store personal information". **New source:** Seattle Children's SurgeryPal privacy policy, opened: the app "does not collect personal identifiers such as names or full birth dates", but does collect pain ratings and device/usage data, sent to a third-party provider (2morrow, Inc.) under a random reference ID. The brief uses this more precise wording instead of "stores no personal information". PAIN abstract not opened; no per-arm statistics added.
+- **WRClear [S10]** — Federal Register PDF re-opened: 25 Jan 2027 (9 a.m.–6 p.m. ET, online and White Oak), indication text, docket FDA-2026-N-15491, 15 Jan comment cut-off for the panel, docket closes 25 Jan, speaker requests by 30 Dec 2026. All confirmed.
+- **Global Watch** — BleepingComputer [S11] re-opened (detection 22 Dec; "application weakness … and the misuse of a session key"; data types; medical and financial records not accessed; no evidence of modification or exfiltration; no ransom; minister quote confirmed). MOH [S13] re-opened (24 Dec; Goh Min Liong, Chief Medical Informatics Officer; "does not automatically provide unrestricted access"). NHG/Synapxe joint statement still not opened. CSA alert-level line dropped from the brief (not re-opened; not needed).
+
+**Title change:** the working title's "a Missing Login Check" repeats Episode 22's title, so the deep dive is titled **"The Second Lock: An 'AI Hacking Tool,' a Hospital Outage, and the Basics That Still Protect Your Health Data"** (Run A's alternative).
+
+**Disclosure:** the brief, scripts and YouTube description include one line noting that an Anthropic model was among those tested and that this package was drafted with Claude. The creator may remove it; if so, remove it everywhere.
+
+Privacy ratings mapped to the site scale: deep dive high; chatbots medium; Shark masks low; SurgeryPal low; WRClear medium.

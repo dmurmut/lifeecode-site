@@ -13,7 +13,7 @@
 | 26 | Nov 29 – Dec 5, 2026 | The Vendor Knew You Were in Therapy: What the LifeStance Leak Shows About Mental-Health Data | awaiting review — pull request open; brief at `brief-data/26.json`; package in `editorial/episodes/en26_november_29_december_5_2026/` |
 | 27 | Dec 6–12, 2026 | The Most Private Records There Are: What the Monash IVF Leak Shows About Fertility Data | awaiting review — pull request open; brief at `brief-data/27.json`; package in `editorial/episodes/en27_december_6_12_2026/` |
 | 28 | Dec 13–19, 2026 | "De-identified" Isn't a Promise: When Health AI Can Remember Your Records | awaiting review — pull request open; brief at `brief-data/28.json`; package in `editorial/episodes/en28_december_13_19_2026/` |
-| 29 | Dec 20–26, 2026 | Locked Out, Opened Up: A Hospital Outage, a Missing Login Check, and the Basics That Stop Health Hacks (working title) | in production — research complete (Run A); package in `editorial/episodes/en29_december_20_26_2026/` |
+| 29 | Dec 20–26, 2026 | The Second Lock: An “AI Hacking Tool,” a Hospital Outage, and the Basics That Still Protect Your Health Data | awaiting review — pull request open; brief at `brief-data/29.json`; package in `editorial/episodes/en29_december_20_26_2026/` |
 
 ## Hindi
 | Episode | Title | Source |
@@ -31,4 +31,4 @@
 
 Next episodes: English 30, Hindi 28 (week of 27 December 2026 – 2 January 2027).
 
-Note: the English 23 / Hindi 21 rows are carried from the unmerged branch `weekly/2026-11-15`, the English 24 / Hindi 22 rows from the unmerged branch `weekly/2026-11-22`, the English 25 / Hindi 23 rows from the unmerged branch `weekly/2026-11-29`, the English 26 / Hindi 24 rows from the unmerged branch `weekly/2026-12-06`, the English 27 / Hindi 25 rows from the unmerged branch `weekly/2026-12-13`, and the English 28 / Hindi 26 rows from the unmerged branch `weekly/2026-12-20`; those packages live on their branches until merged.
+Note: the English 23 / Hindi 21 rows are carried from the unmerged branch `weekly/2026-11-15`, the English 24 / Hindi 22 rows from the unmerged branch `weekly/2026-11-22`, the English 25 / Hindi 23 rows from the unmerged branch `weekly/2026-11-29`, the English 26 / Hindi 24 rows from the unmerged branch `weekly/2026-12-06`, the English 27 / Hindi 25 rows from the unmerged branch `weekly/2026-12-13`, the English 28 / Hindi 26 rows from the unmerged branch `weekly/2026-12-20`, and the English 29 / Hindi 27 rows from the branch `weekly/2026-12-27`; those packages live on their branches until merged.
