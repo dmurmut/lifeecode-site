@@ -10,6 +10,7 @@
 | 23 | Nov 8–14, 2026 | "Private and Secure" — Then Sent to Meta? The FTC and Seven States vs. Hims & Hers | awaiting review — pull request open; brief at `brief-data/23.json`; package in `editorial/episodes/en23_november_8_14_2026/` |
 | 24 | Nov 15–21, 2026 | Your Records, Your App — and Outside HIPAA: What the New Privacy Rule Changes for You | awaiting review — pull request open; brief at `brief-data/24.json`; package in `editorial/episodes/en24_november_15_21_2026/` |
 | 25 | Nov 22–28, 2026 | The Breach That Knows Your Device: What Boston Scientific's Phone-Scam Breach Means for Implant Patients | awaiting review — pull request open; brief at `brief-data/25.json`; package in `editorial/episodes/en25_november_22_28_2026/` |
+| 26 | Nov 29 – Dec 5, 2026 | The Vendor Knew You Were in Therapy: What the LifeStance Leak Shows About Mental-Health Data | awaiting review — pull request open; brief at `brief-data/26.json`; package in `editorial/episodes/en26_november_29_december_5_2026/` |
 
 ## Hindi
 | Episode | Title | Source |
@@ -20,7 +21,8 @@
 | 21 | आपका health data, आपकी permission? — Consent Manager और India का नया data law (final title; coverage Nov 8–14, 2026; release Tue 17 Nov 2026 8:00 AM IST) | package ready, awaiting creator review — source re-verification pending (see `verification_log_hi21.md`) — `editorial/episodes/hi21_november_8_14_2026/` |
 | 22 | पहले AI से पूछते हैं, फिर doctor से? — health सवालों में AI कब काम का, कब नहीं (final title; coverage Nov 15–21, 2026; release Tue 24 Nov 2026 8:00 AM IST) | package ready, awaiting creator review — source re-verification pending (see `verification_log_hi22.md`) — `editorial/episodes/hi22_november_15_21_2026/` |
 | 23 | ABHA का OTP माँगा गया — दें या न दें? (final title; coverage Nov 22–28, 2026; release Tue 1 Dec 2026 8:00 AM IST) | package ready, awaiting creator review — sources re-verified in Run B except the dropped Boston Scientific hook (see `verification_log_hi23.md`) — `editorial/episodes/hi23_november_22_28_2026/` |
+| 24 | आपकी hospital file किसके पास है — और leak हुई तो आपको कौन बताएगा? (final title; coverage Nov 29 – Dec 5, 2026; release Tue 8 Dec 2026 8:00 AM IST) | package ready, awaiting creator review — sources re-verified in Run B except MediaNama and the Khaitan PDF, which could not be re-opened (claims corroborated or dropped; see `verification_log_hi24.md`) — `editorial/episodes/hi24_november_29_december_5_2026/` |
 
-Next episodes: English 26, Hindi 24 (week of 29 November – 5 December 2026).
+Next episodes: English 27, Hindi 25 (week of 6–12 December 2026).
 
-Note: the English 23 / Hindi 21 rows are carried from the unmerged branch `weekly/2026-11-15`, and the English 24 / Hindi 22 rows from the unmerged branch `weekly/2026-11-22`; those packages live on their branches until merged.
+Note: the English 23 / Hindi 21 rows are carried from the unmerged branch `weekly/2026-11-15`, the English 24 / Hindi 22 rows from the unmerged branch `weekly/2026-11-22`, and the English 25 / Hindi 23 rows from the unmerged branch `weekly/2026-11-29`; those packages live on their branches until merged.
