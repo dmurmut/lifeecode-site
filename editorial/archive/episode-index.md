@@ -7,13 +7,13 @@
 | 12 | Aug 24–30, 2026 | One Sensor, Two Signals: A Wearable May Help People With Diabetes See Trouble Earlier | published (brief-data/12.json) |
 | 13–21 | | Titles pending from the creator; produced in Manus, not published on the site | |
 | 22 | Nov 1–7, 2026 | The Vendor You Never Met: A Transcription Breach, 13.3 Million Patients, and a Missing Login Check | published (brief-data/22.json; merged in pull request #1); package in `editorial/episodes/en22_november_1_7_2026/` |
-| 23 | Nov 8–14, 2026 | "Private and Secure" — Then Sent to Meta? The FTC and Seven States vs. Hims & Hers | awaiting review — pull request open; brief at `brief-data/23.json`; package in `editorial/episodes/en23_november_8_14_2026/` |
-| 24 | Nov 15–21, 2026 | Your Records, Your App — and Outside HIPAA: What the New Privacy Rule Changes for You | awaiting review — pull request open; brief at `brief-data/24.json`; package in `editorial/episodes/en24_november_15_21_2026/` |
-| 25 | Nov 22–28, 2026 | The Breach That Knows Your Device: What Boston Scientific's Phone-Scam Breach Means for Implant Patients | awaiting review — pull request open; brief at `brief-data/25.json`; package in `editorial/episodes/en25_november_22_28_2026/` |
-| 26 | Nov 29 – Dec 5, 2026 | The Vendor Knew You Were in Therapy: What the LifeStance Leak Shows About Mental-Health Data | awaiting review — pull request open; brief at `brief-data/26.json`; package in `editorial/episodes/en26_november_29_december_5_2026/` |
-| 27 | Dec 6–12, 2026 | The Most Private Records There Are: What the Monash IVF Leak Shows About Fertility Data | awaiting review — pull request open; brief at `brief-data/27.json`; package in `editorial/episodes/en27_december_6_12_2026/` |
-| 28 | Dec 13–19, 2026 | "De-identified" Isn't a Promise: When Health AI Can Remember Your Records | awaiting review — pull request open; brief at `brief-data/28.json`; package in `editorial/episodes/en28_december_13_19_2026/` |
-| 29 | Dec 20–26, 2026 | The Second Lock: An “AI Hacking Tool,” a Hospital Outage, and the Basics That Still Protect Your Health Data | awaiting review — pull request open; brief at `brief-data/29.json`; package in `editorial/episodes/en29_december_20_26_2026/` |
+| 23 | Nov 8–14, 2026 | "Private and Secure" — Then Sent to Meta? The FTC and Seven States vs. Hims & Hers | website brief published 31 Dec 2026 (brief-data/23.json; audio not recorded); package in `editorial/episodes/en23_november_8_14_2026/` |
+| 24 | Nov 15–21, 2026 | Your Records, Your App — and Outside HIPAA: What the New Privacy Rule Changes for You | website brief published 31 Dec 2026 (brief-data/24.json; audio not recorded); package in `editorial/episodes/en24_november_15_21_2026/` |
+| 25 | Nov 22–28, 2026 | The Breach That Knows Your Device: What Boston Scientific's Phone-Scam Breach Means for Implant Patients | website brief published 31 Dec 2026 (brief-data/25.json; audio not recorded); package in `editorial/episodes/en25_november_22_28_2026/` |
+| 26 | Nov 29 – Dec 5, 2026 | The Vendor Knew You Were in Therapy: What the LifeStance Leak Shows About Mental-Health Data | website brief published 31 Dec 2026 (brief-data/26.json; audio not recorded); package in `editorial/episodes/en26_november_29_december_5_2026/` |
+| 27 | Dec 6–12, 2026 | The Most Private Records There Are: What the Monash IVF Leak Shows About Fertility Data | website brief published 31 Dec 2026 (brief-data/27.json; audio not recorded); package in `editorial/episodes/en27_december_6_12_2026/` |
+| 28 | Dec 13–19, 2026 | "De-identified" Isn't a Promise: When Health AI Can Remember Your Records | website brief published 31 Dec 2026 (brief-data/28.json; audio not recorded); package in `editorial/episodes/en28_december_13_19_2026/` |
+| 29 | Dec 20–26, 2026 | The Second Lock: An “AI Hacking Tool,” a Hospital Outage, and the Basics That Still Protect Your Health Data | website brief published 31 Dec 2026 (brief-data/29.json; audio not recorded); package in `editorial/episodes/en29_december_20_26_2026/` |
 
 ## Hindi
 | Episode | Title | Source |
@@ -31,4 +31,4 @@
 
 Next episodes: English 30, Hindi 28 (week of 27 December 2026 – 2 January 2027).
 
-Note: the English 23 / Hindi 21 rows are carried from the unmerged branch `weekly/2026-11-15`, the English 24 / Hindi 22 rows from the unmerged branch `weekly/2026-11-22`, the English 25 / Hindi 23 rows from the unmerged branch `weekly/2026-11-29`, the English 26 / Hindi 24 rows from the unmerged branch `weekly/2026-12-06`, the English 27 / Hindi 25 rows from the unmerged branch `weekly/2026-12-13`, the English 28 / Hindi 26 rows from the unmerged branch `weekly/2026-12-20`, and the English 29 / Hindi 27 rows from the branch `weekly/2026-12-27`; those packages live on their branches until merged.
+Note: English 23–29 and Hindi 21–27 packages were merged into main on 31 Dec 2026.
