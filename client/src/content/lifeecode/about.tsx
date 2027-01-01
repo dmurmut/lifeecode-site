@@ -10,9 +10,9 @@ export default function PublishedContent() {
         <div className="mt-14 grid gap-12 border-t border-stone-900/15 pt-10 lg:grid-cols-[.78fr_1.22fr]">
           <aside>
             <img
-              alt="Abstract leaf and data illustration representing privacy-first health technology"
-              className="w-full max-w-[340px]"
-              src="/media/lifeecode-privacy-illustration_2ca91e03.png"
+              alt="LifeeCode heart-and-lock symbol"
+              className="w-full max-w-[200px]"
+              src="/media/lifeecode/lifeecode-icon.svg"
             />
           </aside>
           <div className="max-w-2xl">
@@ -29,7 +29,7 @@ export default function PublishedContent() {
               announcements leave out.
             </p>
             <div className="mt-10 grid gap-5 sm:grid-cols-2">
-              <div className="border-l-2 border-[#2d6a5a] pl-5">
+              <div className="border-l-2 border-[#E33B3B] pl-5">
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
                   width="23"
@@ -40,7 +40,7 @@ export default function PublishedContent() {
                   strokeWidth="2"
                   strokeLinecap="round"
                   strokeLinejoin="round"
-                  className="lucide lucide-shield-check text-[#2d6a5a]"
+                  className="lucide lucide-shield-check text-[#E33B3B]"
                 >
                   <path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"></path>
                   <path d="m9 12 2 2 4-4"></path>

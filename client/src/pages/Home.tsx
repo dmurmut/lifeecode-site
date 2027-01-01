@@ -165,12 +165,12 @@ export default function Home() {
       <section className="band" aria-labelledby="lifeecode-title">
         <div className="site-frame flex flex-wrap items-center justify-between gap-x-16 gap-y-6 py-12">
           <div className="min-w-0 flex-[1_1_22rem]">
-            <p className="folio-label text-[#0F6E73]">Also from Deveendra</p>
+            <p className="folio-label text-[#0B1426]">Also from Deveendra</p>
             <h2 id="lifeecode-title" className="small-heading mt-2 text-[1.6rem]">LifeeCode</h2>
           </div>
           <div className="min-w-0 flex-[2_1_30rem]">
             <p className="text-[1.1rem] leading-[1.6] text-[#3D4139]">Health technology explained with an emphasis on evidence, privacy, and practical understanding—weekly briefs and podcasts in English and Hindi.</p>
-            <a href="/lifeecode/" className="mt-2 inline-flex items-center py-2 text-[1rem] font-semibold text-[#0F6E73] underline decoration-[#0F6E73]/40 underline-offset-[5px] hover:decoration-[#0F6E73]">Explore LifeeCode</a>
+            <a href="/lifeecode/" className="mt-2 inline-flex items-center py-2 text-[1rem] font-semibold text-[#0B1426] underline decoration-[#0B1426]/40 underline-offset-[5px] hover:decoration-[#0B1426]">Explore LifeeCode</a>
           </div>
         </div>
       </section>

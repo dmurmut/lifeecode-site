@@ -11,88 +11,29 @@ export default function LifeeCodeLanding() {
   return (
     <LifeeCodeLayout>
       <div className="lc-home-content">
-        <section className="relative isolate min-h-[620px] overflow-hidden bg-[#f4fbfc] md:min-h-[650px]">
-          <img
-            alt="Health technology and wellness"
-            className="absolute inset-0 -z-20 h-full w-full object-cover object-center opacity-[.31]"
-            src="/media/lifeecode-original-hero_184536a2.png"
-          />
-          <div className="absolute inset-0 -z-10 bg-white/60"></div>
-          <div className="lc-frame flex min-h-[620px] flex-col items-center justify-center py-16 text-center md:min-h-[650px]">
-            <p className="lc-eyebrow">Episode {latestIssue.issue} is now live</p>
-            <h1 className="lc-hero-heading max-w-4xl">
-              The Future of Your Well-being
-            </h1>
-            <p className="mt-5 max-w-2xl text-[1rem] leading-7 text-slate-600">
-              Privacy-first, evidence-based health technology analysis — every
-              week. 5 signals that matter, filtered through a cybersecurity
-              lens, so you stay informed without the noise.
-            </p>
-            <div className="mt-7 flex flex-wrap justify-center gap-2.5">
-              <a href={latestBriefPath} className="lc-button-primary">
-                Read Episode {latestIssue.issue}{" "}
-                <svg
-                  xmlns="http://www.w3.org/2000/svg"
-                  width="14"
-                  height="14"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  strokeWidth="2"
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  className="lucide lucide-arrow-right"
-                >
-                  <path d="M5 12h14"></path>
-                  <path d="m12 5 7 7-7 7"></path>
-                </svg>
-              </a>
-              <a
-                href="https://open.spotify.com/episode/6PxTqKJu3d5asEWAcnVSMZ?si=tC2ssFF_T4y8NkfDRGnkJA"
-                target="_blank"
-                rel="noreferrer"
-                className="lc-button-quiet"
-              >
-                <svg
-                  xmlns="http://www.w3.org/2000/svg"
-                  width="14"
-                  height="14"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  strokeWidth="2"
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  className="lucide lucide-podcast"
-                >
-                  <path d="M16.85 18.58a9 9 0 1 0-9.7 0"></path>
-                  <path d="M8 14a5 5 0 1 1 8 0"></path>
-                  <circle cx="12" cy="11" r="1"></circle>
-                  <path d="M13 17a1 1 0 1 0-2 0l.5 4.5a.5.5 0 1 0 1 0Z"></path>
-                </svg>{" "}
-                English podcast
-              </a>
-              <a href="/lifeecode/hindi/briefs/11/" className="lc-button-quiet">
-                <svg
-                  xmlns="http://www.w3.org/2000/svg"
-                  width="14"
-                  height="14"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  strokeWidth="2"
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  className="lucide lucide-headphones"
-                >
-                  <path d="M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3"></path>
-                </svg>{" "}
-                Hinglish Brief 11
-              </a>
+        <section className="border-b border-[#D8D2C6]">
+          <div className="lc-frame grid items-center gap-10 py-14 md:grid-cols-[minmax(0,1.35fr)_minmax(0,1fr)] md:py-20">
+            <div>
+              <p className="lc-eyebrow">Episode {latestIssue.issue} is now live</p>
+              <h1 className="mt-5">
+                <img src="/media/lifeecode/lifeecode-logo-navy.svg" alt="LifeeCode" width="746" height="100" className="h-auto w-full max-w-[420px]" />
+              </h1>
+              <p className="mt-4 text-[1.05rem] font-semibold tracking-[0.01em] text-[#252923]">Health Tech · Privacy-First · Evidence-Based</p>
+              <p className="mt-1 text-[0.95rem] text-[#5B5F57]">by Deveendra Murmu</p>
+              <p className="mt-6 max-w-xl text-[1.05rem] leading-7 text-[#3D4139]">
+                Privacy-first, evidence-based health technology analysis — every
+                week. 5 signals that matter, filtered through a cybersecurity
+                lens, so you stay informed without the noise.
+              </p>
+              <div className="mt-7 flex flex-wrap gap-2.5">
+                <a href={latestBriefPath} className="lc-button-primary">Read Episode {latestIssue.issue}</a>
+                <a href="https://open.spotify.com/show/4iQ2BZmKzf0pnjXvzNAOax" target="_blank" rel="noreferrer" className="lc-button-quiet">Listen on Spotify</a>
+                <a href="/lifeecode/hindi/briefs/11/" className="lc-button-quiet">Hinglish Brief 11</a>
+              </div>
             </div>
-            <p className="mt-5 text-[.68rem] font-semibold text-slate-400">
-              Video deep-dives are on a short pause. The podcast continues.
-            </p>
+            <a href="https://open.spotify.com/show/4iQ2BZmKzf0pnjXvzNAOax" target="_blank" rel="noreferrer" className="justify-self-center md:justify-self-end">
+              <img src="/media/lifeecode/spotify-cover.webp" alt="LifeeCode — Health Tech Weekly podcast cover, by Deveendra Murmu" width="800" height="800" className="w-full max-w-[340px] border border-[#D8D2C6]" />
+            </a>
           </div>
         </section>
         <section className="lc-frame py-18 md:py-24">
@@ -112,10 +53,9 @@ export default function LifeeCodeLanding() {
           <div className="mt-14 grid gap-4 md:grid-cols-2">
             <a
               href="/lifeecode/briefs/"
-              className="group relative rounded-2xl border p-7 shadow-[0_8px_25px_rgba(42,61,82,.04)] transition duration-200 hover:-translate-y-1 hover:shadow-[0_14px_34px_rgba(42,61,82,.09)] border-[#8d54ff]/25 bg-[#faf7ff]"
+              className="group relative rounded-2xl border p-7 shadow-[0_8px_25px_rgba(42,61,82,.04)] transition duration-200 hover:-translate-y-1 hover:shadow-[0_14px_34px_rgba(42,61,82,.09)] lc-plain-card"
             >
-              <span className="text-2xl">📰</span>
-              <h3 className="mt-4 text-[2rem] leading-none lc-card-heading">
+              <h3 className="text-[2rem] leading-none lc-card-heading">
                 Weekly Briefs
               </h3>
               <p className="mt-4 max-w-lg text-[.85rem] leading-6 text-slate-600">
@@ -123,7 +63,7 @@ export default function LifeeCodeLanding() {
                 updates—from breakthrough devices to FDA approvals and research
                 findings.
               </p>
-              <span className="mt-5 inline-flex items-center gap-2 text-[.77rem] font-bold text-[#0d8095] lc-card-link">
+              <span className="mt-5 inline-flex items-center gap-2 text-[.77rem] font-bold text-[#0B1426] lc-card-link">
                 Read Briefs{" "}
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
@@ -144,17 +84,16 @@ export default function LifeeCodeLanding() {
             </a>
             <a
               href="/lifeecode/podcast/"
-              className="group relative rounded-2xl border p-7 shadow-[0_8px_25px_rgba(42,61,82,.04)] transition duration-200 hover:-translate-y-1 hover:shadow-[0_14px_34px_rgba(42,61,82,.09)] border-[#00b8db]/25 bg-[#f2fcff]"
+              className="group relative rounded-2xl border p-7 shadow-[0_8px_25px_rgba(42,61,82,.04)] transition duration-200 hover:-translate-y-1 hover:shadow-[0_14px_34px_rgba(42,61,82,.09)] lc-plain-card"
             >
-              <span className="text-2xl">🎙️</span>
-              <h3 className="mt-4 text-[2rem] leading-none lc-card-heading">
+              <h3 className="text-[2rem] leading-none lc-card-heading">
                 English Podcast
               </h3>
               <p className="mt-4 max-w-lg text-[.85rem] leading-6 text-slate-600">
                 Thoughtful weekly commentary and analysis, built for your
                 commute, workout, or a quiet moment to catch up.
               </p>
-              <span className="mt-5 inline-flex items-center gap-2 text-[.77rem] font-bold text-[#0d8095] lc-card-link">
+              <span className="mt-5 inline-flex items-center gap-2 text-[.77rem] font-bold text-[#0B1426] lc-card-link">
                 Explore the podcast{" "}
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
@@ -175,13 +114,12 @@ export default function LifeeCodeLanding() {
             </a>
             <a
               href="/lifeecode/hindi/"
-              className="group relative rounded-2xl border p-7 shadow-[0_8px_25px_rgba(42,61,82,.04)] transition duration-200 hover:-translate-y-1 hover:shadow-[0_14px_34px_rgba(42,61,82,.09)] border-[#00c950]/25 bg-[#f2fff7]"
+              className="group relative rounded-2xl border p-7 shadow-[0_8px_25px_rgba(42,61,82,.04)] transition duration-200 hover:-translate-y-1 hover:shadow-[0_14px_34px_rgba(42,61,82,.09)] lc-plain-card"
             >
-              <span className="text-2xl">🇮🇳</span>
-              <span className="absolute right-6 top-6 rounded-full px-2.5 py-1 text-[.63rem] font-extrabold bg-[#dcfce7] text-[#15803d]">
+              <span className="absolute right-6 top-6 rounded-full px-2.5 py-1 text-[.63rem] font-extrabold bg-[#EDE8DF] text-[#252923]">
                 Audio first
               </span>
-              <h3 className="mt-4 text-[2rem] leading-none lc-card-heading">
+              <h3 className="text-[2rem] leading-none lc-card-heading">
                 Hindi / Hinglish
               </h3>
               <p className="mt-4 max-w-lg text-[.85rem] leading-6 text-slate-600">
@@ -189,7 +127,7 @@ export default function LifeeCodeLanding() {
                 like AI, privacy, wearables, and sleep score kept in Roman
                 script.
               </p>
-              <span className="mt-5 inline-flex items-center gap-2 text-[.77rem] font-bold text-[#0d8095] lc-card-link">
+              <span className="mt-5 inline-flex items-center gap-2 text-[.77rem] font-bold text-[#0B1426] lc-card-link">
                 Explore Hindi / Hinglish{" "}
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
@@ -212,20 +150,19 @@ export default function LifeeCodeLanding() {
               href="https://youtu.be/9-cl5btA8-8"
               target="_blank"
               rel="noreferrer"
-              className="group relative rounded-2xl border p-7 shadow-[0_8px_25px_rgba(42,61,82,.04)] transition duration-200 hover:-translate-y-1 hover:shadow-[0_14px_34px_rgba(42,61,82,.09)] border-[#fc3c44]/25 bg-[#fff7f7]"
+              className="group relative rounded-2xl border p-7 shadow-[0_8px_25px_rgba(42,61,82,.04)] transition duration-200 hover:-translate-y-1 hover:shadow-[0_14px_34px_rgba(42,61,82,.09)] lc-plain-card"
             >
-              <span className="text-2xl">▶️</span>
-              <span className="absolute right-6 top-6 rounded-full px-2.5 py-1 text-[.63rem] font-extrabold bg-[#ffe9ea] text-[#e0353d]">
+              <span className="absolute right-6 top-6 rounded-full px-2.5 py-1 text-[.63rem] font-extrabold bg-[#EDE8DF] text-[#252923]">
                 Returning soon
               </span>
-              <h3 className="mt-4 text-[2rem] leading-none lc-card-heading">
+              <h3 className="text-[2rem] leading-none lc-card-heading">
                 YouTube Archive
               </h3>
               <p className="mt-4 max-w-lg text-[.85rem] leading-6 text-slate-600">
                 The video series is taking a short pause while the podcast
                 continues. Episode 7 remains available to watch.
               </p>
-              <span className="mt-5 inline-flex items-center gap-2 text-[.77rem] font-bold text-[#0d8095] lc-card-link">
+              <span className="mt-5 inline-flex items-center gap-2 text-[.77rem] font-bold text-[#0B1426] lc-card-link">
                 Watch Episode 7{" "}
                 <svg
                   xmlns="http://www.w3.org/2000/svg"

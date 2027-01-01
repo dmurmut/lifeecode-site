@@ -107,7 +107,7 @@ function shareImage(entryPath) {
   if (entryPath.startsWith("/lifeecode/"))
     return {
       src: "/media/share-lifeecode.jpg",
-      alt: "LifeeCode — privacy-first, evidence-based health technology",
+      alt: "LifeeCode — Health Tech · Privacy-First · Evidence-Based, by Deveendra Murmu",
     };
   return {
     src: "/media/share-author.jpg",
